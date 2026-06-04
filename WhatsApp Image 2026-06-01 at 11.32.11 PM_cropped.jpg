@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 37,
+    "left": 0,
+    "width": 1144,
+    "height": 1525,
+    "isRotated": false,
+    "originalWidth": 1144,
+    "originalHeight": 1600
+  },
+  "imagePath": "image-targets/WhatsApp Image 2026-06-01 at 11.32.11 PM_luminance.jpg",
+  "metadata": null,
+  "name": "WhatsApp Image 2026-06-01 at 11.32.11 PM",
+  "resources": {
+    "originalImage": "WhatsApp Image 2026-06-01 at 11.32.11 PM_original.jpg",
+    "croppedImage": "WhatsApp Image 2026-06-01 at 11.32.11 PM_cropped.jpg",
+    "thumbnailImage": "WhatsApp Image 2026-06-01 at 11.32.11 PM_thumbnail.jpg",
+    "luminanceImage": "WhatsApp Image 2026-06-01 at 11.32.11 PM_luminance.jpg"
+  },
+  "created": 1780533826201,
+  "updated": 1780533826201
+}
